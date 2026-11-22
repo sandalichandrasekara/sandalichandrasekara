@@ -1,13 +1,14 @@
-## Hey, I'm Sandali 
+## Hey, I'm Sandali Chandrasekara
 
-Becoming the engineer I've always wanted to be ❤️  
+*Becoming the engineer I've always wanted to be* ❤️
 
-<p align="left">
-<a href="https://www.linkedin.com/in/sandalichandrasekara/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="25" width="35" /></a>
-<a href="https://medium.com/@sandalichandrasekara" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Medium" height="25" width="35" /></a>
-<a href="https://x.com/sanyyylia" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="X (Twitter)" height="25" width="35" /></a>
-</p>
-
+Site Reliability Engineer based in Colombo, Sri Lanka.
+ 
+### Get in touch
+ 
+- [LinkedIn](https://www.linkedin.com/in/sandalichandrasekara)
+- [Medium](https://medium.com/@sandalichandrasekara)
+- [X](https://x.com/sanyyylia)
 
 <!---
 SandaliChandrasekara/SandaliChandrasekara is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
